@@ -27,6 +27,8 @@ revm.workspace = true
 op-revm = { workspace = true, optional = true }
 op-alloy = { workspace = true, optional = true }
 
+zksync-os-revm = { workspace = true, optional = true }
+
 auto_impl.workspace = true
 derive_more.workspace = true
 thiserror.workspace = true
@@ -50,6 +52,7 @@ std = [
 	"alloy-sol-types/std",
 	"derive_more/std",
 	"op-revm?/std",
+	"zksync-os-revm",
 	"thiserror/std",
 	"op-alloy?/std",
 	"alloy-rpc-types-eth?/std",

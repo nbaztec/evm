@@ -101,3 +101,12 @@ impl InvalidTxError for op_revm::OpTransactionError {
         }
     }
 }
+
+// #[cfg(feature = "zksync")]
+impl InvalidTxError for zksync_os_revm::ZKsyncTxError {
+    fn as_invalid_tx_err(&self) -> Option<&InvalidTransaction> {
+        match self {
+            Self::Base(tx) => Some(tx),
+        }
+    }
+}

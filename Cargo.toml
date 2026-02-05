@@ -37,6 +37,7 @@ rustdoc-args = ["--cfg", "docsrs"]
 [workspace.dependencies]
 alloy-evm = { version = "0.26.3", path = "crates/evm", default-features = false }
 alloy-op-evm = { version = "0.26.3", path = "crates/op-evm", default-features = false }
+alloy-zksync-os-evm = { version = "0.26.3", path = "crates/zksync-os-evm", default-features = false }
 
 # alloy
 alloy-eip2124 = { version = "0.2", default-features = false }
@@ -58,6 +59,7 @@ op-alloy = { version = "0.23", default-features = false, features = [
 # revm
 revm = { version = "34.0.0", default-features = false }
 op-revm = { version = "15.0.0", default-features = false }
+zksync-os-revm = { git = "https://github.com/nbaztec/zksync-os-revm", branch = "revm-34.0.0-alloy-zksync-os-evm" }
 
 # misc
 auto_impl = "1"
